@@ -1,0 +1,1 @@
+module.exports = {content:['./app/**/*.{ts,tsx}','./lib/**/*.{ts,tsx}'],theme:{extend:{colors:{navy:'#102b45',sky:'#dff3fc',accent:'#1479a6'},fontFamily:{sans:['Arial','sans-serif']}}},plugins:[]};
